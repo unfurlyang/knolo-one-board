@@ -1,0 +1,25 @@
+{
+  "name": "knolo-one-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence replay for three throws under a shared board registration. Local only.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node bin/check.mjs",
+    "rebuild": "node bin/replay.mjs --save",
+    "replay": "node bin/replay.mjs",
+    "lab": "node bin/lab.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  },
+  "license": "Apache-2.0"
+}

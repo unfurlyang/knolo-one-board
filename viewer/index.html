@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9f8f3">
+<title>One Board · Can these three throws score 117?</title>
+<meta name="description" content="A local evidence replay. Compare three dart positions under a shared camera registration and inspect the Knolo receipt for each source.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%23213de1'/%3E%3Ccircle cx='20' cy='20' r='11' fill='white'/%3E%3Ccircle cx='20' cy='20' r='5' fill='%23213de1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./board.css">
+</head>
+<body>
+<header class="bar"><div class="max top">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#1c3edb"/><circle cx="20" cy="20" r="12" fill="#f9f8f3"/><circle cx="20" cy="20" r="6" fill="#1c3edb"/><path fill="#f9f8f3" d="M19 9h2v22h-2Z" transform="rotate(36 20 20) translate(0 -11)"/></svg>One Board</div>
+  <nav><button id="about" data-i="how">How it works</button><button id="lang" lang="zh">中文</button><a id="repo" href="https://github.com/unfurlyang/knolo-one-board" rel="noopener" target="_blank">GitHub ↗</a></nav>
+</div></header>
+<main class="max">
+  <h1 id="title"></h1>
+  <div id="cases" role="group" aria-label="Recordings"></div>
+  <div class="compact"><label for="picker" data-i="record">Recording</label><select id="picker"></select></div>
+  <section class="split" aria-labelledby="title">
+    <figure>
+      <div class="topline"><span id="take-label"></span><span id="preset"></span></div>
+      <div class="face">
+        <svg id="board" viewBox="0 0 436 436" role="img" aria-label="Registered board"></svg>
+        <div id="hotspots"></div>
+      </div>
+      <figcaption><button id="prev" aria-label="Previous throw">←</button><span id="focus"></span><button id="next" aria-label="Next throw">→</button></figcaption>
+    </figure>
+    <div class="results">
+      <div class="summary" aria-live="polite" aria-atomic="true">
+        <div class="line"><span class="flag" id="symbol" aria-hidden="true"></span><h2 id="verdict"></h2></div>
+        <p id="why"></p>
+      </div>
+      <h3 id="list-title" data-i="select">Compare readings</h3>
+      <div id="columns" class="row"></div>
+      <div id="rows" role="group" aria-labelledby="list-title"></div>
+      <div id="detail"></div>
+    </div>
+  </section>
+  <details id="ledger">
+   <summary><span data-i="evidence">Inspect the evidence</span><span class="plus" aria-hidden="true"></span></summary>
+   <p data-i="scope">This viewer illustrates a saved run. Verify the query receipts locally and recompute the score separately.</p>
+   <div id="sources"></div>
+   <div id="pinline"></div>
+  </details>
+  <footer><span data-i="credit">Synthetic records · Created by unfurlyang with AI assistance</span><span>Knolo #294 &nbsp; / &nbsp; Apache-2.0</span></footer>
+  <noscript>Enable JavaScript to switch recordings. You can also read pack/report.json in the repository.</noscript>
+</main>
+<dialog id="help" aria-labelledby="htitle">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="htitle" data-i="how">How it works</h2><div id="steps"></div>
+</dialog>
+<script src="./board.js" defer></script>
+</body>
+</html>

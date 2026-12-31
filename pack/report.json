@@ -1,0 +1,350 @@
+{
+  "pin": {
+    "sha256": "0b982af52051c1ef93fb8dd008f83dc974df2a28b4af0b2a2b469cd6d54b239b",
+    "stateRoot": "sha256-bc68ffdee2ee31c15b67fe514515cbd1406f2824fa80c019c759dfc3873fd849"
+  },
+  "links": [
+    {
+      "name": "scorebook",
+      "query": "singles doubles triples bulls",
+      "objectId": "sha256-057cb1a1402199edb6d7c22e406fa590a689c638524c4030aaf413ecd6779ec6",
+      "source": "evidence/scorebook.md",
+      "bundle": "pack/receipts/scorebook.json"
+    },
+    {
+      "name": "register",
+      "query": "camera offsets shared between throws",
+      "objectId": "sha256-b23281bce3c3c4dd5971444413e7faef885333b906699666aed12851f39ce58f",
+      "source": "evidence/register.md",
+      "bundle": "pack/receipts/register.json"
+    },
+    {
+      "name": "tripod",
+      "query": "uninterrupted tripod recording",
+      "objectId": "sha256-a302e8a9c6f2ba3f1146a906b6db7c4bf080076e4ce8bc2f99b2dd083922c60c",
+      "source": "evidence/tripod.md",
+      "bundle": "pack/receipts/tripod.json"
+    },
+    {
+      "name": "splice",
+      "query": "documented cut spliced recording",
+      "objectId": "sha256-8e0d28a74225556a6b41a97dde28c2d220cc999dce081bd8f2b3d423bb41b431",
+      "source": "evidence/splice.md",
+      "bundle": "pack/receipts/splice.json"
+    },
+    {
+      "name": "witness",
+      "query": "settings booth log",
+      "objectId": "sha256-9578b8120236b401393e97a4d3c64db57d86408373acf7d66b8103a5487fc46f",
+      "source": "evidence/witness.md",
+      "bundle": "pack/receipts/witness.json"
+    },
+    {
+      "name": "balance",
+      "query": "balance round determine total",
+      "objectId": "sha256-a20d84c3f5b76b99a69e8da612408c64712f749222be7473ca4f9e24b310cd50",
+      "source": "evidence/balance.md",
+      "bundle": "pack/receipts/balance.json"
+    },
+    {
+      "name": "fog",
+      "query": "missing registration fog archive",
+      "objectId": "sha256-93e257ed8e534b59aa44f96fb1470601a118a4b708fc06a7219938c117e5b4e4",
+      "source": "evidence/fog.md",
+      "bundle": "pack/receipts/fog.json"
+    },
+    {
+      "name": "return",
+      "query": "replay return original take",
+      "objectId": "sha256-230e71d44f1b151cbb07c9669160e8ccbd4e35d36fdc9e4e33568dee8e0fe772",
+      "source": "evidence/return.md",
+      "bundle": "pack/receipts/return.json"
+    }
+  ],
+  "rounds": [
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "tripod"
+      ],
+      "id": "tripod",
+      "target": 117,
+      "verdict": "EXCLUDED",
+      "lost": [],
+      "rows": [
+        {
+          "presets": [
+            "A",
+            "A",
+            "A"
+          ],
+          "points": [
+            7,
+            20,
+            50
+          ],
+          "total": 77
+        },
+        {
+          "presets": [
+            "B",
+            "B",
+            "B"
+          ],
+          "points": [
+            19,
+            60,
+            50
+          ],
+          "total": 129
+        }
+      ],
+      "totals": [
+        77,
+        129
+      ],
+      "excludedByLink": [
+        89,
+        117
+      ]
+    },
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "splice"
+      ],
+      "id": "splice",
+      "target": 117,
+      "verdict": "UNRESOLVED",
+      "lost": [],
+      "rows": [
+        {
+          "presets": [
+            "A",
+            "A",
+            "A"
+          ],
+          "points": [
+            7,
+            20,
+            50
+          ],
+          "total": 77
+        },
+        {
+          "presets": [
+            "A",
+            "B",
+            "B"
+          ],
+          "points": [
+            7,
+            60,
+            50
+          ],
+          "total": 117
+        },
+        {
+          "presets": [
+            "B",
+            "A",
+            "A"
+          ],
+          "points": [
+            19,
+            20,
+            50
+          ],
+          "total": 89
+        },
+        {
+          "presets": [
+            "B",
+            "B",
+            "B"
+          ],
+          "points": [
+            19,
+            60,
+            50
+          ],
+          "total": 129
+        }
+      ],
+      "totals": [
+        77,
+        89,
+        117,
+        129
+      ],
+      "excludedByLink": []
+    },
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "witness"
+      ],
+      "id": "witness",
+      "target": 117,
+      "verdict": "SUPPORTED",
+      "lost": [],
+      "rows": [
+        {
+          "presets": [
+            "A",
+            "B",
+            "B"
+          ],
+          "points": [
+            7,
+            60,
+            50
+          ],
+          "total": 117
+        }
+      ],
+      "totals": [
+        117
+      ],
+      "excludedByLink": []
+    },
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "balance"
+      ],
+      "id": "balance",
+      "target": 81,
+      "verdict": "SUPPORTED",
+      "lost": [],
+      "rows": [
+        {
+          "presets": [
+            "A",
+            "A",
+            "A"
+          ],
+          "points": [
+            7,
+            24,
+            50
+          ],
+          "total": 81
+        },
+        {
+          "presets": [
+            "B",
+            "B",
+            "B"
+          ],
+          "points": [
+            19,
+            12,
+            50
+          ],
+          "total": 81
+        }
+      ],
+      "totals": [
+        81
+      ],
+      "excludedByLink": [
+        69,
+        93
+      ]
+    },
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "fog"
+      ],
+      "id": "fog",
+      "target": 117,
+      "verdict": "INCOMPLETE",
+      "lost": [
+        "ash"
+      ],
+      "rows": [],
+      "totals": [],
+      "excludedByLink": []
+    },
+    {
+      "evidence": [
+        "scorebook",
+        "register",
+        "return"
+      ],
+      "id": "return",
+      "target": 117,
+      "verdict": "EXCLUDED",
+      "lost": [],
+      "rows": [
+        {
+          "presets": [
+            "A",
+            "A",
+            "A"
+          ],
+          "points": [
+            7,
+            50,
+            20
+          ],
+          "total": 77
+        },
+        {
+          "presets": [
+            "A",
+            "B",
+            "A"
+          ],
+          "points": [
+            7,
+            50,
+            20
+          ],
+          "total": 77
+        },
+        {
+          "presets": [
+            "B",
+            "A",
+            "B"
+          ],
+          "points": [
+            19,
+            50,
+            60
+          ],
+          "total": 129
+        },
+        {
+          "presets": [
+            "B",
+            "B",
+            "B"
+          ],
+          "points": [
+            19,
+            50,
+            60
+          ],
+          "total": 129
+        }
+      ],
+      "totals": [
+        77,
+        129
+      ],
+      "excludedByLink": [
+        89,
+        117
+      ]
+    }
+  ]
+}

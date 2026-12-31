@@ -1,0 +1,8 @@
+node_modules/
+.sandbox/
+.cache/
+.tmp/
+.DS_Store
+*.log
+
+dist/
